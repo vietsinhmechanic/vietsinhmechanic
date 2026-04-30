@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viet Sinh Mechanical Co., Ltd — Industrial Foundation Equipment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0B1C3D;--navy-mid:#162950;--navy-light:#1E3A6E;
+  --steel:#8A9BB5;--steel-light:#C4CFDF;--silver:#E8ECF1;
+  --accent:#D4870A;--accent-light:#F0A020;--white:#FFFFFF;
+  --text-dark:#0B1C3D;--text-mid:#3D5275;
+  --font-head:'Barlow Condensed',sans-serif;--font-body:'Barlow',sans-serif;
+}
+body{font-family:var(--font-body);color:var(--text-dark);background:var(--white);overflow-x:hidden}
+a{text-decoration:none;color:inherit;cursor:pointer}
+
+/* ===== NAV ===== */
+nav{position:sticky;top:0;z-index:200;background:var(--navy);border-bottom:1px solid rgba(255,255,255,0.08);padding:0 4%}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-family:var(--font-head);font-size:19px;font-weight:700;color:var(--white);letter-spacing:1px;display:flex;align-items:center;gap:10px;flex-shrink:0;cursor:pointer}
+.logo-icon{width:34px;height:34px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--white);flex-shrink:0}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{font-size:13px;font-weight:500;color:var(--steel-light);letter-spacing:.3px;padding:6px 12px;transition:color .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--white)}
+.nav-links a.active{border-bottom:2px solid var(--accent)}
+.nav-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nav-search{display:flex;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:6px 12px;gap:8px}
+.nav-search input{background:transparent;border:none;outline:none;color:var(--white);font-size:13px;width:130px;font-family:var(--font-body)}
+.nav-search input::placeholder{color:var(--steel)}
+.nav-search svg{width:14px;height:14px;color:var(--steel);flex-shrink:0}
+.lang-switch{display:flex;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.lang-btn{padding:6px 12px;font-size:12px;font-weight:700;color:var(--steel);letter-spacing:.5px;cursor:pointer;transition:.2s}
+.lang-btn.active{background:var(--accent);color:var(--white)}
+.nav-cta{background:var(--accent);color:var(--white);padding:8px 18px;font-size:13px;font-weight:600;border:none;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.nav-cta:hover{background:var(--accent-light)}
+
+/* ===== PAGE SYSTEM ===== */
+.page{display:none}
+.page.active{display:block}
+
+/* ===== COMMON ===== */
+section{padding:72px 4%}
+.container{max-width:1280px;margin:0 auto}
+.section-tag{display:inline-block;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:12px;text-transform:uppercase}
+.section-title{font-family:var(--font-head);font-size:clamp(28px,4vw,46px);font-weight:800;line-height:1.05;letter-spacing:-.5px;margin-bottom:16px}
+.section-sub{font-size:15px;color:var(--text-mid);line-height:1.7;max-width:560px;font-weight:300}
+.title-row{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:52px}
+.btn-primary{background:var(--accent);color:var(--white);padding:14px 28px;font-size:14px;font-weight:700;letter-spacing:1px;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn-primary:hover{background:var(--accent-light)}
+.btn-outline-dark{background:transparent;color:var(--navy);padding:13px 28px;font-size:14px;font-weight:600;border:1px solid var(--navy);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn-outline-dark:hover{background:var(--navy);color:var(--white)}
+
+/* ===== PAGE HERO BANNER (subpages) ===== */
+.page-hero{background:var(--navy);padding:56px 4%;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:48px 48px}
+.page-hero-inner{max-width:1280px;margin:0 auto;position:relative;z-index:1}
+.page-hero .section-tag{color:var(--accent-light)}
+.page-hero-title{font-family:var(--font-head);font-size:clamp(36px,5vw,64px);font-weight:800;color:var(--white);line-height:.95;letter-spacing:-1px}
+.page-hero-title span{color:var(--accent)}
+.breadcrumb{font-size:13px;color:var(--steel);margin-top:16px}
+.breadcrumb span{color:var(--steel-light)}
+
+/* ===========================
+   HOME PAGE
+=========================== */
+
+/* --- HOME HERO --- */
+.home-hero{background:var(--navy);padding:0;position:relative;overflow:hidden}
+.home-hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:48px 48px;z-index:0}
+.home-hero-inner{display:grid;grid-template-columns:1fr 1fr;min-height:580px;position:relative;z-index:1;max-width:100%}
+.home-hero-content{padding:72px 5% 72px 6%;display:flex;flex-direction:column;justify-content:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(212,135,10,.15);border:1px solid rgba(212,135,10,.3);color:var(--accent-light);padding:6px 14px;font-size:11px;font-weight:700;letter-spacing:1.5px;margin-bottom:24px;width:fit-content;text-transform:uppercase}
+.hero-tag::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%;flex-shrink:0}
+.home-hero-content h1{font-family:var(--font-head);font-size:clamp(42px,5.5vw,72px);font-weight:800;color:var(--white);line-height:.93;letter-spacing:-1.5px;margin-bottom:22px}
+.home-hero-content h1 span{color:var(--accent)}
+.hero-desc{font-size:15px;color:var(--steel-light);line-height:1.75;margin-bottom:36px;font-weight:300;max-width:440px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-hero{background:var(--accent);color:var(--white);padding:14px 28px;font-size:14px;font-weight:700;letter-spacing:.5px;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn-hero:hover{background:var(--accent-light)}
+.btn-hero-outline{background:transparent;color:var(--white);padding:13px 28px;font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.3);cursor:pointer}
+.btn-hero-outline:hover{border-color:var(--white)}
+.hero-footnote{margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:var(--steel);line-height:1.7;font-weight:300;max-width:440px}
+.hero-footnote strong{color:var(--steel-light);font-weight:500}
+.home-hero-visual{position:relative;overflow:hidden;background:var(--navy-light)}
+.home-hero-visual img{width:100%;height:100%;object-fit:cover;opacity:.75;display:block}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to right,var(--navy) 0%,transparent 35%);z-index:1;pointer-events:none}
+.hero-badge{position:absolute;bottom:28px;left:28px;background:var(--accent);color:var(--white);padding:12px 20px;z-index:2}
+.hero-badge-num{font-family:var(--font-head);font-size:24px;font-weight:800;line-height:1}
+.hero-badge-text{font-size:10px;font-weight:600;letter-spacing:.8px;opacity:.9;margin-top:2px}
+.hero-badge2{position:absolute;top:28px;right:28px;background:rgba(11,28,61,.85);border:1px solid rgba(255,255,255,.2);color:var(--white);padding:8px 14px;font-size:11px;font-weight:600;letter-spacing:.5px;z-index:2}
+
+/* --- S2: NĂNG LỰC --- */
+.capacity-section{background:var(--silver)}
+.capacity-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin-bottom:56px}
+.capacity-card{background:var(--white);padding:40px 32px;border-right:1px solid var(--silver);text-align:center}
+.capacity-card:last-child{border-right:none}
+.capacity-big-num{font-family:var(--font-head);font-size:64px;font-weight:800;color:var(--navy);line-height:1}
+.capacity-big-num span{color:var(--accent)}
+.capacity-label{font-size:13px;font-weight:600;color:var(--text-mid);letter-spacing:.5px;margin-top:4px;text-transform:uppercase}
+.capacity-desc{font-size:13px;color:var(--steel);line-height:1.6;margin-top:10px;font-weight:300}
+/* Product sketch icons row */
+.product-sketches{display:flex;justify-content:center;gap:24px;margin-top:20px;flex-wrap:wrap}
+.sketch-item{text-align:center}
+.sketch-icon{width:56px;height:56px;margin:0 auto 6px}
+.sketch-label{font-size:11px;color:var(--text-mid);font-weight:500}
+/* Map */
+.map-container{background:var(--white);border:1px solid var(--silver);padding:40px;position:relative}
+.map-title{font-family:var(--font-head);font-size:22px;font-weight:700;color:var(--text-dark);margin-bottom:24px;text-align:center}
+.world-map-wrap{position:relative;max-width:700px;margin:0 auto}
+.world-map-wrap svg{width:100%;height:auto}
+.map-legend{display:flex;gap:24px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.map-legend-item{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text-mid)}
+.map-legend-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex-shrink:0}
+/* Video */
+.video-block{background:var(--navy);padding:48px;text-align:center}
+.video-block-title{font-family:var(--font-head);font-size:26px;font-weight:700;color:var(--white);margin-bottom:24px}
+.video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:760px;margin:0 auto}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+
+/* --- S3: FLAGSHIP PRODUCT --- */
+.flagship-section{background:var(--white)}
+.flagship-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.flagship-img{position:relative;overflow:hidden}
+.flagship-img img{width:100%;height:480px;object-fit:cover;display:block}
+.flagship-badge-top1{position:absolute;top:24px;left:24px;background:var(--accent);color:var(--white);padding:10px 18px;font-family:var(--font-head);font-size:13px;font-weight:700;letter-spacing:1px}
+.flagship-specs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.spec-box{background:var(--silver);padding:16px 18px}
+.spec-box-val{font-family:var(--font-head);font-size:22px;font-weight:800;color:var(--navy)}
+.spec-box-key{font-size:11px;color:var(--steel);letter-spacing:.5px;margin-top:2px;text-transform:uppercase}
+
+/* --- S4: TẠI SAO CHỌN --- */
+.why-section{background:var(--navy);padding:72px 4%}
+.why-section .section-title{color:var(--white)}
+.why-section .section-tag{color:var(--accent-light)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);margin-top:52px}
+.why-card{background:var(--navy-mid);padding:36px 28px;transition:.3s;border-top:3px solid transparent}
+.why-card:hover{background:var(--navy-light);border-top-color:var(--accent)}
+.why-icon{width:52px;height:52px;background:rgba(212,135,10,.15);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.why-icon svg{width:26px;height:26px;color:var(--accent)}
+.why-title{font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--white);margin-bottom:10px}
+.why-text{font-size:13px;color:var(--steel);line-height:1.7;font-weight:300}
+
+/* --- S5: TIN TỨC --- */
+.news-section{background:var(--silver)}
+.news-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+.news-card{background:var(--white);overflow:hidden;transition:.25s;cursor:pointer}
+.news-card:hover{box-shadow:0 8px 32px rgba(11,28,61,.1)}
+.news-card:hover .news-title{color:var(--accent)}
+.news-img{height:220px;overflow:hidden;position:relative;background:var(--silver)}
+.news-img.tall{height:340px}
+.news-img img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.news-card:hover .news-img img{transform:scale(1.03)}
+.news-cat{position:absolute;top:16px;left:16px;background:var(--navy);color:var(--white);font-size:10px;font-weight:700;padding:4px 10px;letter-spacing:1px;text-transform:uppercase}
+.news-body{padding:20px 22px}
+.news-date{font-size:11px;color:var(--steel);letter-spacing:.5px;margin-bottom:8px}
+.news-title{font-family:var(--font-head);font-size:18px;font-weight:700;color:var(--text-dark);line-height:1.2;transition:.2s}
+.news-excerpt{font-size:13px;color:var(--text-mid);line-height:1.6;margin-top:8px;font-weight:300}
+.news-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:13px;font-weight:600;margin-top:14px}
+
+/* --- S6: ĐỐI TÁC --- */
+.partners-section{background:var(--white);padding:56px 4%}
+.partners-logos{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--silver);margin-top:40px;border:1px solid var(--silver)}
+.partner-logo-box{background:var(--white);padding:28px 20px;display:flex;align-items:center;justify-content:center;transition:.2s}
+.partner-logo-box:hover{background:var(--silver)}
+.partner-logo-text{font-family:var(--font-head);font-size:15px;font-weight:700;color:var(--text-mid);letter-spacing:.5px;text-align:center}
+
+/* --- S7: CTA --- */
+.cta-section{background:var(--accent);padding:72px 4%}
+.cta-inner{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.cta-title{font-family:var(--font-head);font-size:clamp(32px,4vw,52px);font-weight:800;color:var(--white);line-height:.95;letter-spacing:-1px}
+.cta-sub{font-size:16px;color:rgba(255,255,255,.85);line-height:1.7;margin-top:16px;font-weight:300}
+.cta-actions{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.btn-cta-white{background:var(--white);color:var(--accent);padding:16px 32px;font-size:15px;font-weight:700;letter-spacing:.5px;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn-cta-outline{background:transparent;color:var(--white);padding:15px 32px;font-size:15px;font-weight:600;border:2px solid rgba(255,255,255,.5);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.cta-contact-info{margin-top:20px}
+.cta-contact-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;color:rgba(255,255,255,.9);font-size:14px;font-weight:400}
+.cta-contact-row svg{width:18px;height:18px;color:rgba(255,255,255,.7);flex-shrink:0}
+
+/* ===========================
+   ABOUT PAGE
+=========================== */
+.about-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.about-img-wrap{position:relative}
+.about-img-wrap img{width:100%;height:460px;object-fit:cover;display:block}
+.about-overlay-stat{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(11,28,61,.95));padding:28px}
+.about-stat-row{display:flex;gap:24px}
+.about-stat-num{font-family:var(--font-head);font-size:26px;font-weight:800;color:var(--white)}
+.about-stat-num span{color:var(--accent);font-size:17px}
+.about-stat-label{font-size:10px;color:var(--steel-light);letter-spacing:.5px;margin-top:2px;text-transform:uppercase}
+.partner-chip{background:var(--silver);padding:7px 14px;font-size:11px;font-weight:700;color:var(--text-mid);letter-spacing:.5px;display:inline-block;margin:4px 4px 0 0}
+
+/* Timeline */
+.timeline-section{background:var(--silver)}
+.timeline{position:relative;padding-left:40px;max-width:800px;margin:0 auto}
+.timeline::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--steel-light)}
+.timeline-item{position:relative;margin-bottom:32px}
+.timeline-item::before{content:'';position:absolute;left:-36px;top:4px;width:14px;height:14px;background:var(--accent);border-radius:50%;border:3px solid var(--white)}
+.tl-year{font-family:var(--font-head);font-size:14px;font-weight:800;color:var(--accent);letter-spacing:.5px;margin-bottom:4px}
+.tl-title{font-size:16px;font-weight:600;color:var(--text-dark);margin-bottom:4px}
+.tl-text{font-size:14px;color:var(--text-mid);line-height:1.6;font-weight:300}
+
+/* Team */
+.team-section{background:var(--white)}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.team-card{border:1px solid var(--silver);overflow:hidden;transition:.25s}
+.team-card:hover{border-color:var(--navy);box-shadow:0 8px 24px rgba(11,28,61,.08)}
+.team-photo{height:260px;background:var(--silver);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.team-photo img{width:100%;height:100%;object-fit:cover}
+.team-initials{font-family:var(--font-head);font-size:52px;font-weight:800;color:var(--steel-light)}
+.team-body{padding:22px 24px}
+.team-name{font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--text-dark);margin-bottom:4px}
+.team-role{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px}
+.team-bio{font-size:13px;color:var(--text-mid);line-height:1.6;font-weight:300}
+
+/* ===========================
+   PRODUCTS PAGE
+=========================== */
+.products-filter{background:var(--silver);padding:24px 4%;border-bottom:1px solid rgba(0,0,0,.06)}
+.filter-inner{max-width:1280px;margin:0 auto;display:flex;gap:8px;flex-wrap:wrap}
+.filter-btn{padding:9px 20px;font-size:13px;font-weight:600;border:1px solid rgba(11,28,61,.15);background:var(--white);color:var(--text-mid);cursor:pointer;transition:.2s;letter-spacing:.3px}
+.filter-btn.active,.filter-btn:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.products-section{background:var(--white)}
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.product-card{border:1px solid var(--silver);overflow:hidden;transition:.25s}
+.product-card:hover{border-color:var(--navy);box-shadow:0 8px 28px rgba(11,28,61,.1)}
+.product-img{height:220px;overflow:hidden;position:relative;background:var(--silver)}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.product-card:hover .product-img img{transform:scale(1.04)}
+.product-tag-badge{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--white);font-size:10px;font-weight:700;padding:4px 10px;letter-spacing:1px;text-transform:uppercase}
+.product-body{padding:22px 26px}
+.product-title{font-family:var(--font-head);font-size:21px;font-weight:700;color:var(--text-dark);margin-bottom:6px}
+.product-desc{font-size:13px;color:var(--text-mid);line-height:1.7;margin-bottom:16px;font-weight:300}
+.spec-tag{background:var(--silver);color:var(--text-mid);font-size:10px;font-weight:600;padding:4px 10px;letter-spacing:.5px;display:inline-block;margin:3px 3px 0 0}
+.product-cta{display:flex;align-items:center;gap:6px;color:var(--accent);font-size:13px;font-weight:600;margin-top:16px}
+
+/* ===========================
+   SERVICES PAGE
+=========================== */
+.services-section{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.service-card{border:1px solid var(--silver);padding:36px 32px;transition:.25s;display:flex;gap:24px}
+.service-card:hover{border-color:var(--navy);box-shadow:0 6px 24px rgba(11,28,61,.08)}
+.service-icon-box{width:60px;height:60px;background:var(--silver);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.service-icon-box svg{width:28px;height:28px;color:var(--navy)}
+.service-title{font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--text-dark);margin-bottom:8px}
+.service-text{font-size:14px;color:var(--text-mid);line-height:1.7;font-weight:300}
+.service-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.s-tag{background:var(--silver);color:var(--text-mid);font-size:11px;font-weight:600;padding:4px 10px}
+
+/* ===========================
+   NEWS PAGE
+=========================== */
+.news-page-section{background:var(--white)}
+.news-page-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.news-page-card{background:var(--white);border:1px solid var(--silver);overflow:hidden;transition:.25s;cursor:pointer}
+.news-page-card:hover{border-color:var(--navy);box-shadow:0 6px 24px rgba(11,28,61,.08)}
+.news-page-card:hover .np-title{color:var(--accent)}
+.np-img{height:200px;overflow:hidden;position:relative;background:var(--silver)}
+.np-img img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.news-page-card:hover .np-img img{transform:scale(1.03)}
+.np-cat{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--white);font-size:10px;font-weight:700;padding:4px 10px;letter-spacing:1px;text-transform:uppercase}
+.np-body{padding:20px 22px}
+.np-date{font-size:11px;color:var(--steel);letter-spacing:.5px;margin-bottom:8px;text-transform:uppercase}
+.np-title{font-family:var(--font-head);font-size:18px;font-weight:700;color:var(--text-dark);line-height:1.2;transition:.2s;margin-bottom:8px}
+.np-excerpt{font-size:13px;color:var(--text-mid);line-height:1.6;font-weight:300}
+.np-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:13px;font-weight:600;margin-top:12px}
+
+/* ===========================
+   CONTACT PAGE
+=========================== */
+.contact-section{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact-info-title{font-family:var(--font-head);font-size:22px;font-weight:700;color:var(--text-dark);margin-bottom:28px}
+.contact-method{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start}
+.c-icon{width:46px;height:46px;background:var(--silver);flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.c-icon svg{width:20px;height:20px;color:var(--navy)}
+.c-label{font-size:10px;font-weight:700;color:var(--steel);letter-spacing:1px;margin-bottom:4px;text-transform:uppercase}
+.c-value{font-size:14px;color:var(--text-dark);font-weight:500}
+.c-value a{color:var(--navy)}
+.c-value a:hover{color:var(--accent)}
+.social-row{display:flex;gap:12px;margin-top:28px;padding-top:24px;border-top:1px solid var(--silver)}
+.social-btn{display:flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--silver);font-size:13px;font-weight:600;color:var(--text-dark);transition:.2s;cursor:pointer}
+.social-btn:hover{border-color:var(--navy);color:var(--navy)}
+.social-btn svg{width:18px;height:18px}
+.map-frame{height:280px;background:var(--silver);margin-top:28px;overflow:hidden;border:1px solid rgba(0,0,0,.06)}
+.map-frame iframe{width:100%;height:100%;border:0}
+.contact-form-box{background:var(--navy);padding:40px}
+.cf-title{font-family:var(--font-head);font-size:24px;font-weight:700;color:var(--white);margin-bottom:28px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{margin-bottom:14px}
+.form-group label{display:block;font-size:11px;font-weight:600;color:var(--steel);letter-spacing:.8px;margin-bottom:7px;text-transform:uppercase}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--white);padding:11px 14px;font-size:14px;font-family:var(--font-body);outline:none;transition:.2s}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--steel)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent)}
+.form-group select{appearance:none}
+.form-group select option{background:var(--navy-mid)}
+.form-group textarea{resize:vertical;min-height:100px}
+.submit-btn{width:100%;background:var(--accent);color:var(--white);padding:15px;font-size:14px;font-weight:700;letter-spacing:1px;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.submit-btn:hover{background:var(--accent-light)}
+
+/* ===== FOOTER ===== */
+footer{background:var(--navy-mid);color:var(--steel);padding:48px 4% 28px}
+.footer-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px}
+.footer-brand .logo{margin-bottom:16px}
+.footer-brand p{font-size:13px;line-height:1.7;color:var(--steel);font-weight:300;max-width:280px}
+.footer-col-title{font-size:11px;font-weight:700;color:var(--steel-light);letter-spacing:1.5px;margin-bottom:16px;text-transform:uppercase}
+.footer-links-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links-list a{font-size:13px;color:var(--steel);transition:.2s}
+.footer-links-list a:hover{color:var(--white)}
+.footer-cert{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.cert-badge{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:5px 12px;font-size:10px;font-weight:700;color:var(--steel-light);letter-spacing:.5px;display:inline-block;text-transform:uppercase}
+.footer-bottom{max-width:1280px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.footer-copy{font-size:12px;color:var(--steel)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .home-hero-inner,.flagship-grid,.about-intro-grid,.contact-grid,.cta-inner{grid-template-columns:1fr}
+  .home-hero-visual{min-height:320px}
+  .capacity-grid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .news-grid{grid-template-columns:1fr 1fr}
+  .partners-logos{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav-search{display:none}
+  .capacity-grid,.why-grid,.news-grid,.news-page-grid,.products-grid,.services-grid,.team-grid{grid-template-columns:1fr}
+  .title-row,.form-row{grid-template-columns:1fr}
+  .partners-logos{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo" onclick="showPage('home')">
+      <div class="logo-icon">VS</div>
+      <span>VIET SINH MECHANICAL</span>
+    </div>
+    <div class="nav-links">
+      <a onclick="showPage('about')" id="nav-about">About Us</a>
+      <a onclick="showPage('products')" id="nav-products">Products</a>
+      <a onclick="showPage('services')" id="nav-services">Services</a>
+      <a onclick="showPage('news')" id="nav-news">News</a>
+      <a onclick="showPage('contact')" id="nav-contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <div class="nav-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" placeholder="Search..." id="search-input" onkeyup="handleSearch(event)"/>
+      </div>
+      <div class="lang-switch">
+        <div class="lang-btn" id="lang-vi" onclick="setLang('vi')">VI</div>
+        <div class="lang-btn active" id="lang-en" onclick="setLang('en')">EN</div>
+      </div>
+      <button class="nav-cta" onclick="showPage('contact')">Get a Quote</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===========================
+     HOME PAGE
+=========================== -->
+<div class="page active" id="page-home">
+
+  <!-- S1: HERO -->
+  <div class="home-hero">
+    <div class="home-hero-grid-bg"></div>
+    <div class="home-hero-inner">
+      <div class="home-hero-content">
+        <div class="hero-tag">VIETNAM'S #1 MANUFACTURER</div>
+        <h1>INDUSTRIAL<br><span>FOUNDATION</span><br>EQUIPMENT</h1>
+        <p class="hero-desc">High-quality pile drilling equipment trusted across Vietnam's key infrastructure projects and international markets.</p>
+        <div class="hero-btns">
+          <button class="btn-hero" onclick="showPage('products')">Explore Products →</button>
+          <button class="btn-hero-outline" onclick="showPage('contact')">Get Consultation</button>
+        </div>
+        <p class="hero-footnote">Founded in <strong>2008</strong>, Viet Sinh is Vietnam's <strong>leading manufacturer</strong> of bored pile and soil cement drilling equipment, with technology partnership with <strong>Nippon Sharyo, Japan</strong>.</p>
+      </div>
+      <div class="home-hero-visual">
+        <div class="hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=85" alt="Viet Sinh bored pile machine"/>
+        <div class="hero-badge">
+          <div class="hero-badge-num">TOP 1</div>
+          <div class="hero-badge-text">DOMESTIC MANUFACTURER</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S2: NĂNG LỰC SẢN XUẤT -->
+  <section class="capacity-section">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:48px">
+        <div class="section-tag">PRODUCTION CAPACITY</div>
+        <h2 class="section-title">Scale & Global Reach</h2>
+      </div>
+      <div class="capacity-grid">
+        <div class="capacity-card">
+          <div class="capacity-big-num">88<span>+</span></div>
+          <div class="capacity-label">UNITS PRODUCED / YEAR</div>
+          <div class="capacity-desc">Consistent growth from 36 units (2017) to 88 units (2023)</div>
+          <div class="product-sketches">
+            <div class="sketch-item">
+              <svg class="sketch-icon" viewBox="0 0 56 56" fill="none">
+                <rect x="20" y="8" width="16" height="40" rx="2" stroke="#0B1C3D" stroke-width="1.5" fill="#E8ECF1"/>
+                <rect x="24" y="4" width="8" height="8" rx="1" stroke="#0B1C3D" stroke-width="1.5" fill="#C4CFDF"/>
+                <rect x="16" y="44" width="24" height="6" rx="1" stroke="#0B1C3D" stroke-width="1.5" fill="#8A9BB5"/>
+                <path d="M28 8 L28 4" stroke="#D4870A" stroke-width="2"/>
+              </svg>
+              <div class="sketch-label">Rotation Head</div>
+            </div>
+            <div class="sketch-item">
+              <svg class="sketch-icon" viewBox="0 0 56 56" fill="none">
+                <rect x="25" y="4" width="6" height="48" rx="1" stroke="#0B1C3D" stroke-width="1.5" fill="#E8ECF1"/>
+                <rect x="22" y="12" width="12" height="4" rx="1" stroke="#0B1C3D" stroke-width="1.5" fill="#C4CFDF"/>
+                <rect x="22" y="24" width="12" height="4" rx="1" stroke="#0B1C3D" stroke-width="1.5" fill="#C4CFDF"/>
+                <rect x="22" y="36" width="12" height="4" rx="1" stroke="#0B1C3D" stroke-width="1.5" fill="#C4CFDF"/>
+                <circle cx="28" cy="50" r="3" stroke="#D4870A" stroke-width="1.5" fill="none"/>
+              </svg>
+              <div class="sketch-label">Kelly Bar</div>
+            </div>
+            <div class="sketch-item">
+              <svg class="sketch-icon" viewBox="0 0 56 56" fill="none">
+                <ellipse cx="28" cy="28" rx="16" ry="16" stroke="#0B1C3D" stroke-width="1.5" fill="#E8ECF1"/>
+                <ellipse cx="28" cy="28" rx="8" ry="8" stroke="#8A9BB5" stroke-width="1.5" fill="#C4CFDF"/>
+                <circle cx="28" cy="28" r="3" fill="#D4870A"/>
+                <path d="M12 28 L6 28M44 28L50 28M28 12L28 6M28 44L28 50" stroke="#0B1C3D" stroke-width="1.5"/>
+              </svg>
+              <div class="sketch-label">CDM Head</div>
+            </div>
+          </div>
+        </div>
+        <div class="capacity-card" style="border-right:1px solid var(--silver)">
+          <div class="capacity-big-num">5<span>+</span></div>
+          <div class="capacity-label">EXPORT MARKETS</div>
+          <div class="capacity-desc">Japan · Philippines · Indonesia · Laos · Cambodia</div>
+          <div class="world-map-wrap" style="margin-top:16px">
+            <svg viewBox="0 0 520 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ocean -->
+              <rect width="520" height="320" fill="#d6e8f5" rx="4"/>
+              <!-- Grid subtle -->
+              <line x1="0" y1="80" x2="520" y2="80" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+              <line x1="0" y1="160" x2="520" y2="160" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+              <line x1="0" y1="240" x2="520" y2="240" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+              <line x1="130" y1="0" x2="130" y2="320" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+              <line x1="260" y1="0" x2="260" y2="320" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+              <line x1="390" y1="0" x2="390" y2="320" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+              <!-- China mainland -->
+              <path d="M150,8 L210,12 L260,18 L300,28 L320,46 L330,66 L326,84 L312,95 L292,100 L272,108 L262,120 L252,132 L242,128 L232,120 L222,114 L212,108 L202,100 L196,88 L190,74 L186,58 L184,38 L188,22 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.7"/>
+              <!-- Korea -->
+              <path d="M336,50 L346,54 L349,68 L343,80 L333,83 L326,76 L326,62 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.7"/>
+              <!-- Japan Honshu -->
+              <path d="M372,36 L386,40 L398,48 L406,58 L402,70 L390,74 L378,68 L368,56 L368,44 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.8"/>
+              <!-- Japan Shikoku/Kyushu area -->
+              <path d="M396,66 L412,62 L428,68 L436,78 L434,90 L422,95 L408,90 L400,80 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.8"/>
+              <path d="M406,90 L416,92 L422,102 L416,112 L406,110 L400,100 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.8"/>
+              <!-- Taiwan -->
+              <path d="M326,122 L334,120 L338,130 L333,140 L324,137 L320,128 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.6"/>
+              <!-- Indochina: Vietnam, Laos, Cambodia, Thailand, Myanmar -->
+              <path d="M186,110 L204,114 L222,120 L240,130 L252,144 L257,160 L260,176 L256,192 L248,207 L244,222 L240,236 L236,250 L232,264 L228,278 L224,290 L220,302 L216,312 L210,302 L206,290 L204,276 L202,262 L200,248 L200,234 L202,220 L204,206 L202,192 L198,178 L194,164 L192,150 L193,136 L196,122 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.8"/>
+              <!-- Thailand / Myanmar west -->
+              <path d="M172,122 L186,122 L192,136 L188,150 L184,164 L178,176 L172,188 L166,200 L162,188 L160,175 L162,162 L167,148 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.7"/>
+              <!-- Malay Peninsula -->
+              <path d="M196,278 L208,282 L216,294 L218,308 L214,318 L208,316 L202,304 L196,292 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.7"/>
+              <!-- Singapore dot -->
+              <circle cx="207" cy="316" r="2.5" fill="#7a9e85"/>
+              <!-- Sumatra -->
+              <path d="M158,282 L180,278 L202,284 L218,298 L228,316 L225,328 L212,330 L196,320 L178,306 L162,292 L154,278 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.7"/>
+              <!-- Java -->
+              <path d="M205,330 L228,322 L252,326 L270,335 L276,346 L268,352 L248,352 L228,346 L210,338 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.7"/>
+              <!-- Kalimantan/Borneo -->
+              <path d="M248,220 L274,214 L298,220 L316,234 L322,254 L318,274 L300,284 L278,286 L258,278 L244,260 L242,240 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.7"/>
+              <!-- Sulawesi -->
+              <path d="M332,238 L342,230 L352,238 L354,254 L346,264 L334,264 L328,252 Z" fill="#b8c9d8" stroke="#8aa5bc" stroke-width="0.6"/>
+              <!-- Philippines Luzon -->
+              <path d="M318,134 L330,130 L340,138 L342,152 L335,163 L322,165 L312,156 L312,143 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.7"/>
+              <!-- Philippines Visayas+Mindanao -->
+              <path d="M322,168 L336,164 L346,172 L348,185 L340,194 L326,196 L316,187 L314,174 Z" fill="#a8c4b0" stroke="#7a9e85" stroke-width="0.7"/>
+
+              <!-- CONNECTION LINES from Vietnam (~228,188) -->
+              <!-- To Japan (~412,78) -->
+              <line x1="228" y1="186" x2="412" y2="78" stroke="#D4870A" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.7"/>
+              <!-- To Philippines (~328,152) -->
+              <line x1="228" y1="186" x2="328" y2="150" stroke="#0B1C3D" stroke-width="1" stroke-dasharray="4,4" opacity="0.4"/>
+              <!-- To Indonesia (~252,338) -->
+              <line x1="228" y1="186" x2="244" y2="330" stroke="#0B1C3D" stroke-width="1" stroke-dasharray="4,4" opacity="0.4"/>
+              <!-- To Laos/Cambodia (~200,162) -->
+              <line x1="228" y1="186" x2="202" y2="162" stroke="#0B1C3D" stroke-width="1" stroke-dasharray="4,4" opacity="0.4"/>
+
+              <!-- PINS -->
+              <!-- Vietnam HOME — Hanoi ~230,170 -->
+              <circle cx="230" cy="172" r="9" fill="rgba(212,135,10,0.25)"/>
+              <circle cx="230" cy="172" r="5.5" fill="#D4870A"/>
+              <circle cx="230" cy="172" r="2.2" fill="white"/>
+              <!-- Japan ~412,78 -->
+              <circle cx="412" cy="78" r="7" fill="rgba(11,28,61,0.2)"/>
+              <circle cx="412" cy="78" r="4.5" fill="#0B1C3D"/>
+              <circle cx="412" cy="78" r="1.8" fill="white"/>
+              <!-- Philippines ~328,150 -->
+              <circle cx="328" cy="150" r="6" fill="rgba(11,28,61,0.18)"/>
+              <circle cx="328" cy="150" r="4" fill="#162950"/>
+              <circle cx="328" cy="150" r="1.6" fill="white"/>
+              <!-- Indonesia/Java ~252,337 -->
+              <circle cx="252" cy="337" r="6" fill="rgba(11,28,61,0.18)"/>
+              <circle cx="252" cy="337" r="4" fill="#162950"/>
+              <circle cx="252" cy="337" r="1.6" fill="white"/>
+              <!-- Laos & Cambodia ~196,162 -->
+              <circle cx="196" cy="160" r="6" fill="rgba(11,28,61,0.18)"/>
+              <circle cx="196" cy="160" r="4" fill="#162950"/>
+              <circle cx="196" cy="160" r="1.6" fill="white"/>
+
+              <!-- LABELS -->
+              <rect x="240" y="163" width="64" height="17" rx="2" fill="#D4870A"/>
+              <text x="272" y="174" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="10" font-weight="700" fill="white" letter-spacing="0.5">VIETNAM ★</text>
+              <rect x="422" y="70" width="52" height="16" rx="2" fill="#0B1C3D" opacity="0.88"/>
+              <text x="448" y="81" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="9" font-weight="700" fill="white" letter-spacing="0.5">JAPAN</text>
+              <rect x="338" y="142" width="74" height="16" rx="2" fill="#0B1C3D" opacity="0.82"/>
+              <text x="375" y="153" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="9" font-weight="600" fill="white" letter-spacing="0.3">PHILIPPINES</text>
+              <rect x="260" y="330" width="70" height="16" rx="2" fill="#0B1C3D" opacity="0.82"/>
+              <text x="295" y="341" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="9" font-weight="600" fill="white" letter-spacing="0.3">INDONESIA</text>
+              <rect x="106" y="152" width="86" height="16" rx="2" fill="#0B1C3D" opacity="0.82"/>
+              <text x="149" y="163" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="9" font-weight="600" fill="white" letter-spacing="0.3">LAOS &amp; CAMBODIA</text>
+            </svg>
+          </div>
+        </div>
+        <div class="capacity-card">
+          <div class="capacity-big-num" style="font-size:40px;line-height:1.2">NIPPON<br>SHARYO</div>
+          <div class="capacity-label">TECHNOLOGY PARTNER</div>
+          <div class="capacity-desc">Technology transfer partnership since 2015 — products meet Japan export standards</div>
+          <div style="margin-top:20px;display:flex;flex-direction:column;gap:8px">
+            <div style="display:flex;gap:8px;align-items:center"><div style="width:8px;height:8px;background:var(--accent);border-radius:50%;flex-shrink:0"></div><span style="font-size:13px;color:var(--text-mid)">Brevini Italia gearbox</span></div>
+            <div style="display:flex;gap:8px;align-items:center"><div style="width:8px;height:8px;background:var(--accent);border-radius:50%;flex-shrink:0"></div><span style="font-size:13px;color:var(--text-mid)">Yuken hydraulic valves</span></div>
+            <div style="display:flex;gap:8px;align-items:center"><div style="width:8px;height:8px;background:var(--accent);border-radius:50%;flex-shrink:0"></div><span style="font-size:13px;color:var(--text-mid)">SKF Japan bearings</span></div>
+            <div style="display:flex;gap:8px;align-items:center"><div style="width:8px;height:8px;background:var(--accent);border-radius:50%;flex-shrink:0"></div><span style="font-size:13px;color:var(--text-mid)">Contarini anti-drop valves</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Video block -->
+      <div class="video-block">
+        <div class="video-block-title">Learn More About Us</div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/rcFsRN4Vfzs" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3: FLAGSHIP PRODUCT -->
+  <section class="flagship-section">
+    <div class="container">
+      <div class="flagship-grid">
+        <div class="flagship-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85" alt="Viet Sinh CDM Rotation Head"/>
+          <div class="flagship-badge-top1">#1 MARKET SHARE IN VIETNAM</div>
+        </div>
+        <div>
+          <div class="section-tag">FLAGSHIP PRODUCT</div>
+          <h2 class="section-title">Soil Cement Pile Machine<br><span style="color:var(--accent)">CDM Rotation Head</span></h2>
+          <p class="section-sub" style="max-width:100%">Viet Sinh's leading product — holding the largest domestic market share. Optimally designed for Vietnam's soil conditions with technology transferred from Japan.</p>
+          <div class="flagship-specs">
+            <div class="spec-box"><div class="spec-box-val">75–150 KW</div><div class="spec-box-key">Motor Power</div></div>
+            <div class="spec-box"><div class="spec-box-val">2,7–10 T.m</div><div class="spec-box-key">Torque</div></div>
+            <div class="spec-box"><div class="spec-box-val">16–38 rpm</div><div class="spec-box-key">Drilling Speed</div></div>
+            <div class="spec-box"><div class="spec-box-val">2 cọc/lần</div><div class="spec-box-key">Special Capacity</div></div>
+          </div>
+          <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
+            <button class="btn-primary" onclick="showPage('products')">View All Products →</button>
+            <button class="btn-outline-dark" onclick="showPage('contact')">Request a Quote</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4: TẠI SAO CHỌN -->
+  <section class="why-section">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:0">
+        <div class="section-tag">WHY CHOOSE VIET SINH?</div>
+        <h2 class="section-title">4 reasons to trust us</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <div class="why-title">Competitive Pricing</div>
+          <p class="why-text">We offer the most competitive prices in the market without compromising quality. Domestic production eliminates import and freight costs.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div class="why-title">Dedicated Service</div>
+          <p class="why-text">24/7 technical support from experienced engineers. Honest rental advisory — we put customer interests first, not just product sales.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="why-title">International Quality Standards</div>
+          <p class="why-text">Viet Sinh equipment is exported to demanding markets like Japan — proof of quality that exceeds international standards. Components imported from Europe and Japan.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+          <div class="why-title">Deep Expertise</div>
+          <p class="why-text">15 years of accumulated experience proven across hundreds of large and small projects nationwide. Unmatched technical depth in foundation construction equipment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5: TIN TỨC -->
+  <section class="news-section">
+    <div class="container">
+      <div class="title-row">
+        <div><div class="section-tag">LATEST NEWS</div><h2 class="section-title">Updates from Viet Sinh</h2></div>
+        <div style="text-align:right"><a onclick="showPage('news')" style="display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:14px;font-weight:600;cursor:pointer">View All News →</a></div>
+      </div>
+      <div class="news-grid">
+        <div class="news-card" onclick="showPage('news')">
+          <div class="news-img tall"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=700&q=80" alt="Hợp tác Nippon Sharyo"/><div class="news-cat">BILATERAL COOPERATION</div></div>
+          <div class="news-body">
+            <div class="news-date">November 15, 2023</div>
+            <div class="news-title">Viet Sinh renews strategic cooperation agreement with Nippon Sharyo Japan</div>
+            <p class="news-excerpt">The strategic partnership renewal ceremony between Viet Sinh Mechanical and Nippon Sharyo was held in Tokyo, marking 8 years of joint technology development...</p>
+            <div class="news-link">Read More →</div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:24px">
+          <div class="news-card" onclick="showPage('news')">
+            <div class="news-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Đào tạo chuyển giao"/><div class="news-cat">TECHNOLOGY TRAINING</div></div>
+            <div class="news-body">
+              <div class="news-date">October 08, 2023</div>
+              <div class="news-title">Next-generation pile drilling technology transfer training program</div>
+              <p class="news-excerpt">Viet Sinh engineers complete advanced technology training from Japanese specialists...</p>
+              <div class="news-link">Read More →</div>
+            </div>
+          </div>
+          <div class="news-card" onclick="showPage('news')">
+            <div class="news-img"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Hoạt động công trường"/><div class="news-cat">SITE OPERATIONS</div></div>
+            <div class="news-body">
+              <div class="news-date">September 22, 2023</div>
+              <div class="news-title">Viet Sinh equipment successfully deployed at North–South Expressway project</div>
+              <p class="news-excerpt">Viet Sinh Rotation Head D20 commissioned for the overpass construction package on the North–South Eastern Expressway...</p>
+              <div class="news-link">Read More →</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6: ĐỐI TÁC TIN TƯỞNG -->
+  <section class="partners-section">
+    <div class="container">
+      <div style="text-align:center">
+        <div class="section-tag">PARTNERS & BRANDS</div>
+        <h2 class="section-title">Trusted by world-leading brands</h2>
+      </div>
+      <div class="partners-logos">
+        <div class="partner-logo-box"><div class="partner-logo-text">NIPPON<br>SHARYO</div></div>
+        <div class="partner-logo-box"><div class="partner-logo-text">BREVINI<br>ITALIA</div></div>
+        <div class="partner-logo-box"><div class="partner-logo-text">YUKEN<br>HYDRAULIC</div></div>
+        <div class="partner-logo-box"><div class="partner-logo-text">SKF<br>BEARINGS</div></div>
+        <div class="partner-logo-box"><div class="partner-logo-text">CONTARINI<br>GROUP</div></div>
+        <div class="partner-logo-box"><div class="partner-logo-text">SAMSUNG<br>C&T</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7: CTA -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div>
+        <h2 class="cta-title">Ready to start<br>your project?</h2>
+        <p class="cta-sub">Our engineering team is always ready to recommend the optimal solution for your specific project.</p>
+      </div>
+      <div>
+        <div class="cta-actions">
+          <button class="btn-cta-white" onclick="showPage('contact')">Contact Us Now →</button>
+          <button class="btn-cta-outline" onclick="showPage('products')">View Product Catalogue</button>
+        </div>
+        <div class="cta-contact-info">
+          <div class="cta-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Dong Tho IZ, Tu Son, Bac Ninh, Vietnam</div>
+          <div class="cta-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>24/7 Technical Hotline</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- end page-home -->
+
+
+<!-- ===========================
+     ABOUT PAGE
+=========================== -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="section-tag" style="color:var(--accent-light)">ABOUT US</div>
+      <div class="page-hero-title">Viet Sinh<br><span>Mechanical</span></div>
+      <div class="breadcrumb">Home <span>/ About Us</span></div>
+    </div>
+  </div>
+
+  <section style="background:var(--white)">
+    <div class="container">
+      <div class="about-intro-grid">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80" alt="Viet Sinh Factory Bac Ninh"/>
+          <div class="about-overlay-stat">
+            <div class="about-stat-row">
+              <div><div class="about-stat-num">6.000<span> m²</span></div><div class="about-stat-label">Factory — Bac Ninh</div></div>
+              <div><div class="about-stat-num">88<span> bộ</span></div><div class="about-stat-label">Capacity 2023</div></div>
+              <div><div class="about-stat-num">50<span>%</span></div><div class="about-stat-label">Domestic Market Share</div></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-tag">OVERVIEW</div>
+          <h2 class="section-title">15 years leading Vietnam's foundation equipment industry</h2>
+          <p style="font-size:15px;color:var(--text-mid);line-height:1.8;font-weight:300;margin-bottom:20px">Founded in 2008, Viet Sinh Mechanical Co., Ltd has grown to become Vietnam's leading manufacturer of bored pile rotation heads and crawler cranes.</p>
+          <p style="font-size:15px;color:var(--text-mid);line-height:1.8;font-weight:300;margin-bottom:28px">With a 6,000 m² factory in Dong Tho IZ, Bac Ninh and a strategic partnership with Nippon Sharyo Japan since 2015, Viet Sinh serves not only the domestic market but also exports to 5 countries in the region.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:6px">
+            <span class="partner-chip">NIPPON SHARYO</span>
+            <span class="partner-chip">BREVINI ITALIA</span>
+            <span class="partner-chip">YUKEN</span>
+            <span class="partner-chip">SKF JAPAN</span>
+            <span class="partner-chip">CONTARINI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline-section">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:52px">
+        <div class="section-tag">COMPANY HISTORY</div>
+        <h2 class="section-title">Key Development Milestones</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><div class="tl-year">2008</div><div class="tl-title">Viet Sinh Mechanical Co., Ltd Founded</div><div class="tl-text">Company established with the mission to become Vietnam's leading pile drilling machine manufacturer, meeting the growing demands of the infrastructure construction industry.</div></div>
+        <div class="timeline-item"><div class="tl-year">2010</div><div class="tl-title">6,000 m² factory inaugurated in Bac Ninh</div><div class="tl-text">Modern manufacturing plant in Dong Tho IZ, Tu Son, Bac Ninh officially begins operations with a fully integrated production line.</div></div>
+        <div class="timeline-item"><div class="tl-year">2013</div><div class="tl-title">First exports to Southeast Asian markets</div><div class="tl-text">Viet Sinh begins exporting products to Philippines, Indonesia, Laos and Cambodia — confirming product quality on the international stage.</div></div>
+        <div class="timeline-item"><div class="tl-year">2015</div><div class="tl-title">Strategic partnership signed with Nippon Sharyo (Japan)</div><div class="tl-text">Technology research and transfer agreement for pile drilling machines and crawler cranes signed, opening a breakthrough development phase.</div></div>
+        <div class="timeline-item"><div class="tl-year">2016</div><div class="tl-title">D6300V series launched — highly rated by Japanese experts</div><div class="tl-text">First product from the Vietnam–Japan technology transfer collaboration, assessed by Japanese engineers and customers as meeting export standards.</div></div>
+        <div class="timeline-item"><div class="tl-year">2020</div><div class="tl-title">Production capacity raised to 59 units/year</div><div class="tl-text">Production line expanded, increasing capacity from 36 units (2017) to 59 units/year, meeting strong post-pandemic market demand.</div></div>
+        <div class="timeline-item"><div class="tl-year">2023</div><div class="tl-title">Reaches 88 units/year — a historic milestone</div><div class="tl-text">Viet Sinh achieves a record 88 units/year and renews the strategic partnership with Nippon Sharyo for an additional 10 years, committing to continued technology innovation.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="team-section">
+    <div class="container">
+      <div class="title-row">
+        <div><div class="section-tag">LEADERSHIP TEAM</div><h2 class="section-title">Management & Experts</h2></div>
+        <p class="section-sub">Experienced leadership team with deep expertise in industrial mechanics and foundation equipment in Vietnam.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo"><div class="team-initials">ND</div></div>
+          <div class="team-body">
+            <div class="team-name">Nguyễn Đình Dũng</div>
+            <div class="team-role">General Director (CEO)</div>
+            <p class="team-bio">Over 20 years of experience in industrial mechanics. Founder who has led Viet Sinh from its earliest days, building the company's leading industry position.</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo"><div class="team-initials">TH</div></div>
+          <div class="team-body">
+            <div class="team-name">Trần Văn Hùng</div>
+            <div class="team-role">Operations Director (COO)</div>
+            <p class="team-bio">Mechanical engineer from Hanoi University of Science and Technology. Oversees all production operations and quality control at the Bac Ninh factory.</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo"><div class="team-initials">LM</div></div>
+          <div class="team-body">
+            <div class="team-name">Lê Văn Minh</div>
+            <div class="team-role">Head of Engineering</div>
+            <p class="team-bio">Pile drilling technical expert with 15 years of experience. Completed advanced training in Japan, responsible for R&D and technology transfer.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===========================
+     PRODUCTS PAGE
+=========================== -->
+<div class="page" id="page-products">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="section-tag" style="color:var(--accent-light)">PRODUCTS</div>
+      <div class="page-hero-title">Product<br><span>Catalogue</span></div>
+      <div class="breadcrumb">Home <span>/ Products</span></div>
+    </div>
+  </div>
+  <div class="products-filter">
+    <div class="filter-inner">
+      <button class="filter-btn active" onclick="filterProducts('all',this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('rotation',this)">Rotation Head</button>
+      <button class="filter-btn" onclick="filterProducts('kelly',this)">Kelly Bar</button>
+      <button class="filter-btn" onclick="filterProducts('cdm',this)">CDM Rotation Head</button>
+      <button class="filter-btn" onclick="filterProducts('other',this)">Other Products</button>
+    </div>
+  </div>
+  <section class="products-section">
+    <div class="container">
+      <div class="products-grid" id="products-grid">
+        <div class="product-card" data-cat="rotation">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Rotation Head D6"/><div class="product-tag-badge">TOP 1 VIETNAM</div></div>
+          <div class="product-body"><div class="product-title">Rotation Head D6</div><p class="product-desc">Compact rotary drive head, ideal for residential and urban infrastructure projects. Brevini gearbox, Yuken valves.</p><div><span class="spec-tag">6 T.m</span><span class="spec-tag">Sâu 50m</span><span class="spec-tag">Ø 0,6–1,2m</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="rotation">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80" alt="Rotation Head D16"/></div>
+          <div class="product-body"><div class="product-title">Rotation Head D16</div><p class="product-desc">Most popular model on the market, balancing performance and operating costs. Suitable for the vast majority of construction types.</p><div><span class="spec-tag">16 T.m</span><span class="spec-tag">Sâu 65m</span><span class="spec-tag">Ø 1,0–2,0m</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="rotation">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80" alt="Rotation Head D25"/><div class="product-tag-badge">EXPORTED TO JAPAN</div></div>
+          <div class="product-body"><div class="product-title">Rotation Head D25</div><p class="product-desc">Top-of-the-range model for large-scale bridge and port projects. Exported to Japan.</p><div><span class="spec-tag">30 T.m</span><span class="spec-tag">Sâu 90m</span><span class="spec-tag">Ø 1,5–3m</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="kelly">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=600&q=80" alt="Kelly Bar 4-section"/></div>
+          <div class="product-body"><div class="product-title">Kelly Bar 4-Section</div><p class="product-desc">4-section drill string from imported steel, lightweight yet durable. Lock connection type — secure grip in hard geology.</p><div><span class="spec-tag">4 tầng</span><span class="spec-tag">30–60m</span><span class="spec-tag">120–320 kNm</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="kelly">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Kelly Bar 5-Section"/><div class="product-tag-badge">NEW 2023</div></div>
+          <div class="product-body"><div class="product-title">Kelly Bar 5-Section</div><p class="product-desc">5-section drill string, reaching 90m depth. Friction connection type — flexible in soft soils and clay.</p><div><span class="spec-tag">5 tầng</span><span class="spec-tag">60–90m</span><span class="spec-tag">320–480 kNm</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="cdm">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="CDM Rotation Head"/><div class="product-tag-badge">#1 VIETNAM</div></div>
+          <div class="product-body"><div class="product-title">CDM Rotation Head</div><p class="product-desc">Rotary head for soil cement mixing piles. Drills 2 piles simultaneously, adjustable center spacing 1200–2200mm. SKF Japan bearings.</p><div><span class="spec-tag">75–150 KW</span><span class="spec-tag">2,7–10 T.m</span><span class="spec-tag">16–38 rpm</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="other">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Auger CDM"/></div>
+          <div class="product-body"><div class="product-title">Auger CDM</div><p class="product-desc">Auger drill bit for CDM soil cement piles. High-strength steel, excellent abrasion resistance in challenging soil conditions.</p><div><span class="spec-tag">Nhiều cỡ</span><span class="spec-tag">Thép hợp kim</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="other">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?w=600&q=80" alt="Crawler Crane"/></div>
+          <div class="product-body"><div class="product-title">Crawler Crane</div><p class="product-desc">Crawler crane for foundation construction. Various load capacities, flexible movement across site terrain.</p><div><span class="spec-tag">50–200 tấn</span><span class="spec-tag">Bánh xích</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+        <div class="product-card" data-cat="other">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=600&q=80" alt="Steel structure fabrication"/></div>
+          <div class="product-body"><div class="product-title">Steel Structure Fabrication</div><p class="product-desc">Precision machining and steel structure fabrication for foundation projects to specific technical requirements.</p><div><span class="spec-tag">Theo yêu cầu</span><span class="spec-tag">Thép nhập khẩu</span></div><div class="product-cta">Request a Quote →</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===========================
+     SERVICES PAGE
+=========================== -->
+<div class="page" id="page-services">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="section-tag" style="color:var(--accent-light)">SERVICES</div>
+      <div class="page-hero-title">Complete<br><span>Solutions</span></div>
+      <div class="breadcrumb">Home <span>/ Services</span></div>
+    </div>
+  </div>
+  <section class="services-section">
+    <div class="container">
+      <div class="title-row" style="margin-bottom:48px">
+        <div><div class="section-tag">ALL SERVICES</div><h2 class="section-title">Services alongside products</h2></div>
+        <p class="section-sub">Viet Sinh not only supplies products but accompanies the full equipment lifecycle — from consultation and installation to long-term maintenance.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <div><div class="service-title">Repair & Scheduled Maintenance</div><p class="service-text">Scheduled maintenance and 24/7 emergency repair. Mobile technical team, 2-hour response time in Hanoi and Bac Ninh areas.</p><div class="service-tags"><span class="s-tag">24/7 Response</span><span class="s-tag">Mobile Technicians</span><span class="s-tag">Official Warranty</span></div></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <div><div class="service-title">Construction Equipment Rental</div><p class="service-text">Pile drilling machines and crawler cranes available for short and long-term project rental. Includes operator and on-site technical supervision.</p><div class="service-tags"><span class="s-tag">Short & Long-term</span><span class="s-tag">With Technician</span><span class="s-tag">Flexible Pricing</span></div></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          <div><div class="service-title">Genuine Spare Parts Supply</div><p class="service-text">Spare parts warehouse with over 2,000 SKUs from Brevini, Yuken, SKF and Contarini. Fast delivery nationwide.</p><div class="service-tags"><span class="s-tag">2,000+ SKUs</span><span class="s-tag">100% Genuine</span><span class="s-tag">Nationwide Delivery</span></div></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg></div>
+          <div><div class="service-title">R&D — Custom Engineering</div><p class="service-text">Research and manufacture of equipment to special technical requirements. Collaboration with Japanese expert team to develop custom solutions.</p><div class="service-tags"><span class="s-tag">Highly Customizable</span><span class="s-tag">Japanese Experts</span><span class="s-tag">Design Confidentiality</span></div></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="service-title">Operator & Technical Training</div><p class="service-text">Drilling machine operator training programs for customer teams. Training available at the Bac Ninh factory or on-site.</p><div class="service-tags"><span class="s-tag">At Factory</span><span class="s-tag">On-site</span><span class="s-tag">Certified</span></div></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div><div class="service-title">Equipment Import/Export</div><p class="service-text">Consulting and support for equipment import/export procedures. Exclusive distribution agent in Vietnam for select international brands.</p><div class="service-tags"><span class="s-tag">Full Procedures</span><span class="s-tag">Exclusive Distribution</span><span class="s-tag">5 Countries</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===========================
+     NEWS PAGE
+=========================== -->
+<div class="page" id="page-news">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="section-tag" style="color:var(--accent-light)">NEWS</div>
+      <div class="page-hero-title">News &<br><span>Events</span></div>
+      <div class="breadcrumb">Home <span>/ News</span></div>
+    </div>
+  </div>
+  <section class="news-page-section">
+    <div class="container">
+      <div style="display:flex;gap:10px;margin-bottom:40px;flex-wrap:wrap">
+        <button class="filter-btn active" style="padding:8px 18px;font-size:13px;font-weight:600;border:1px solid rgba(11,28,61,.15);background:var(--navy);color:var(--white);cursor:pointer">All</button>
+        <button class="filter-btn" style="padding:8px 18px;font-size:13px;font-weight:600;border:1px solid rgba(11,28,61,.15);background:var(--white);color:var(--text-mid);cursor:pointer">Bilateral Cooperation</button>
+        <button class="filter-btn" style="padding:8px 18px;font-size:13px;font-weight:600;border:1px solid rgba(11,28,61,.15);background:var(--white);color:var(--text-mid);cursor:pointer">Technology Training</button>
+        <button class="filter-btn" style="padding:8px 18px;font-size:13px;font-weight:600;border:1px solid rgba(11,28,61,.15);background:var(--white);color:var(--text-mid);cursor:pointer">Site Operations</button>
+      </div>
+      <div class="news-page-grid">
+        <div class="news-page-card"><div class="np-img"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80" alt=""/><div class="np-cat">BILATERAL COOPERATION</div></div><div class="np-body"><div class="np-date">NOV 15, 2023</div><div class="np-title">Strategic cooperation agreement renewed with Nippon Sharyo Japan</div><p class="np-excerpt">Strategic partnership renewal ceremony in Tokyo marks 8 years of Vietnam–Japan pile drilling technology co-development...</p><div class="np-link">Read More →</div></div></div>
+        <div class="news-page-card"><div class="np-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt=""/><div class="np-cat">TECHNOLOGY TRAINING</div></div><div class="np-body"><div class="np-date">OCT 08, 2023</div><div class="np-title">Next-generation pile drilling technology transfer training program</div><p class="np-excerpt">20 Viet Sinh engineers complete a 3-month training program at the Nippon Sharyo factory, mastering next-generation manufacturing technology...</p><div class="np-link">Read More →</div></div></div>
+        <div class="news-page-card"><div class="np-img"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt=""/><div class="np-cat">SITE OPERATIONS</div></div><div class="np-body"><div class="np-date">SEP 22, 2023</div><div class="np-title">Rotation Head D20 deployed at North–South Expressway project</div><p class="np-excerpt">Viet Sinh equipment performs superbly on the overpass construction package of the North–South Eastern Expressway, completing ahead of schedule...</p><div class="np-link">Read More →</div></div></div>
+        <div class="news-page-card"><div class="np-img"><img src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=600&q=80" alt=""/><div class="np-cat">BILATERAL COOPERATION</div></div><div class="np-body"><div class="np-date">AUG 05, 2023</div><div class="np-title">Japanese expert delegation visits and audits Bac Ninh factory</div><p class="np-excerpt">A delegation of 12 specialists from Nippon Sharyo conducts the annual audit at the Viet Sinh factory, confirming Japan export standards...</p><div class="np-link">Read More →</div></div></div>
+        <div class="news-page-card"><div class="np-img"><img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80" alt=""/><div class="np-cat">TECHNOLOGY TRAINING</div></div><div class="np-body"><div class="np-date">JUN 18, 2023</div><div class="np-title">Pile drilling machine operator training course opens at Bac Ninh factory</div><p class="np-excerpt">50 technicians from partner firms join the Rotation Head D16 and D20 operation training course and receive technical certificates...</p><div class="np-link">Read More →</div></div></div>
+        <div class="news-page-card"><div class="np-img"><img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?w=600&q=80" alt=""/><div class="np-cat">SITE OPERATIONS</div></div><div class="np-body"><div class="np-date">APR 30, 2023</div><div class="np-title">CDM Rotation Head completes 500 soil cement piles at Thang Long II Industrial Zone</div><p class="np-excerpt">Foundation treatment project for Samsung factory at Thang Long II Industrial Zone completed 15 days ahead of schedule thanks to Viet Sinh equipment...</p><div class="np-link">Read More →</div></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===========================
+     CONTACT PAGE
+=========================== -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="section-tag" style="color:var(--accent-light)">CONTACT</div>
+      <div class="page-hero-title">Get in<br><span>Touch</span></div>
+      <div class="breadcrumb">Home <span>/ Contact</span></div>
+    </div>
+  </div>
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info-title">Contact Information</div>
+          <div class="contact-method">
+            <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="c-label">MANUFACTURING PLANT</div><div class="c-value">Dong Tho Industrial Zone, Tu Son, Bac Ninh, Vietnam</div></div>
+          </div>
+          <div class="contact-method">
+            <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="c-label">HANOI OFFICE</div><div class="c-value">Floor 5, 123 Lang Street, Dong Da, Hanoi</div></div>
+          </div>
+          <div class="contact-method">
+            <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="c-label">24/7 TECHNICAL HOTLINE</div><div class="c-value"><a href="tel:+84243765888">+84 (24) 3765 8888</a></div></div>
+          </div>
+          <div class="contact-method">
+            <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="c-label">MOBILE / ZALO</div><div class="c-value"><a href="tel:+84912345678">0912 345 678</a> (Zalo same number)</div></div>
+          </div>
+          <div class="contact-method">
+            <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="c-label">EMAIL</div><div class="c-value"><a href="mailto:info@vietsinhmechanical.vn">info@vietsinhmechanical.vn</a></div></div>
+          </div>
+          <div class="contact-method">
+            <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <div><div class="c-label">WEBSITE</div><div class="c-value"><a href="#">www.vietsinhmechanical.vn</a></div></div>
+          </div>
+          <!-- Social -->
+          <div class="social-row">
+            <div class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Facebook
+            </div>
+            <div class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.77 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/></svg>
+              Zalo OA
+            </div>
+            <div class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              YouTube
+            </div>
+          </div>
+          <div class="map-frame" style="margin-top:28px">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724!2d106.0!3d21.12!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDA3JzEyLjAiTiAxMDbCsDAwJzAwLjAiRQ!5e0!3m2!1svi!2s!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="contact-form-box" id="contactFormBox">
+          <div id="contactFormInner">
+            <div class="cf-title">Send a Consultation Request</div>
+            <div class="form-row">
+              <div class="form-group"><label>YOUR NAME</label><input id="cf-name" type="text" placeholder="e.g. Nguyen Van A"/></div>
+              <div class="form-group"><label>PHONE NUMBER</label><input id="cf-phone" type="tel" placeholder="e.g. 0912 345 678"/></div>
+            </div>
+            <div class="form-group"><label>EMAIL ADDRESS</label><input id="cf-email" type="email" placeholder="email@company.vn"/></div>
+            <div class="form-group"><label>DESCRIBE YOUR PROJECT / REQUIREMENTS</label><textarea id="cf-msg" placeholder="Type of construction, soil conditions, required depth, timeline..."></textarea></div>
+            <button class="submit-btn" onclick="submitContactForm()">SEND REQUEST →</button>
+          </div>
+          <div id="contactThankYou" style="display:none;text-align:center;padding:48px 24px">
+            <div style="width:64px;height:64px;background:rgba(212,135,10,.15);border:2px solid var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 24px">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D4870A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:32px;font-weight:800;color:var(--white);margin-bottom:12px">Thank you!</div>
+            <p style="font-size:15px;color:var(--steel-light);line-height:1.7;font-weight:300">Your request has been received.<br><strong style="color:var(--accent-light)">Our specialists will contact you within 12 hours.</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:16px"><div class="logo-icon">VS</div><span style="font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;color:var(--white);letter-spacing:1px">VIET SINH MECHANICAL</span></div>
+      <p>Vietnam's leading bored pile and soil cement drilling equipment manufacturer. Technology partner of Nippon Sharyo Japan since 2015.</p>
+      <div class="footer-cert">
+        <span class="cert-badge">TOP 1 VIETNAM</span>
+        <span class="cert-badge">NIPPON SHARYO</span>
+        <span class="cert-badge">JAPAN EXPORTER</span>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Products</div>
+      <ul class="footer-links-list">
+        <li><a onclick="showPage('products')">Rotation Head</a></li>
+        <li><a onclick="showPage('products')">Kelly Bar</a></li>
+        <li><a onclick="showPage('products')">CDM Rotation Head</a></li>
+        <li><a onclick="showPage('products')">Crawler Crane</a></li>
+        <li><a onclick="showPage('products')">Accessories & Steel Structures</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links-list">
+        <li><a onclick="showPage('services')">Maintenance & Repair</a></li>
+        <li><a onclick="showPage('services')">Equipment Rental</a></li>
+        <li><a onclick="showPage('services')">Spare Parts Supply</a></li>
+        <li><a onclick="showPage('services')">Custom R&D</a></li>
+        <li><a onclick="showPage('services')">Operator Training</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links-list">
+        <li><a>Dong Tho IZ, Tu Son, Bac Ninh, Vietnam</a></li>
+        <li><a href="tel:+84243765888">+84 (24) 3765 8888</a></li>
+        <li><a href="mailto:info@vietsinhmechanical.vn">info@vietsinhmechanical.vn</a></li>
+        <li><a>Zalo: 0912 345 678</a></li>
+        <li><a>Facebook / YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2024 Viet Sinh Mechanical Co., Ltd. Founded 2008. All rights reserved.</div>
+    <div style="display:flex;gap:20px">
+      <a style="font-size:12px;color:var(--steel)">Privacy Policy</a>
+      <a style="font-size:12px;color:var(--steel)">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Page navigation
+function showPage(pageId) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  document.getElementById('page-' + pageId).classList.add('active');
+  const navEl = document.getElementById('nav-' + pageId);
+  if (navEl) navEl.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+// Product filter
+function filterProducts(cat, btn) {
+  document.querySelectorAll('#products-grid .product-card').forEach(card => {
+    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'block' : 'none';
+  });
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+// Language switch
+var currentLang = 'vi';
+var translations = {
+  vi: {
+    'nav-about': 'About Us', 'nav-products': 'Products',
+    'nav-services': 'Services', 'nav-news': 'News', 'nav-contact': 'Contact'
+  },
+  en: {
+    'nav-about': 'About Us', 'nav-products': 'Products',
+    'nav-services': 'Services', 'nav-news': 'News', 'nav-contact': 'Contact'
+  }
+};
+function setLang(lang) {
+  currentLang = lang;
+  document.getElementById('lang-vi').classList.toggle('active', lang === 'vi');
+  document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+  var t = translations[lang];
+  for (var id in t) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = t[id];
+  }
+}
+
+// Contact form submit
+function submitContactForm() {
+  var name = document.getElementById('cf-name').value.trim();
+  var phone = document.getElementById('cf-phone').value.trim();
+  var email = document.getElementById('cf-email').value.trim();
+  var msg = document.getElementById('cf-msg').value.trim();
+  if (!name || !phone || !email || !msg) {
+    alert('Please fill in all fields before submitting.');
+    return;
+  }
+  document.getElementById('contactFormInner').style.display = 'none';
+  document.getElementById('contactThankYou').style.display = 'block';
+}
+
+// Search
+function handleSearch(e) {
+  if (e.key === 'Enter') {
+    var q = e.target.value.trim().toLowerCase();
+    if (!q) return;
+    if (q.includes('sản phẩm') || q.includes('product') || q.includes('kelly') || q.includes('rotation') || q.includes('cdm')) showPage('products');
+    else if (q.includes('dịch vụ') || q.includes('service') || q.includes('bảo trì') || q.includes('cho thuê')) showPage('services');
+    else if (q.includes('tin') || q.includes('news') || q.includes('hợp tác')) showPage('news');
+    else if (q.includes('liên hệ') || q.includes('contact') || q.includes('địa chỉ')) showPage('contact');
+    else if (q.includes('về') || q.includes('about') || q.includes('lịch sử')) showPage('about');
+    e.target.value = '';
+  }
+}
+</script>
+</body>
+</html>
